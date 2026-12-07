@@ -2,8 +2,10 @@
 /* @import './header.css'; */
 @import './nav.css';
 @import './footer.css';
-@import './faqfieldset.css';
+@import './home.css';
+/* @import './faqfieldset.css'; */
 @import './kontakt.css';
+@import './qr.css';
 @import './services-slider.css';
 @import './gallery-slider.css';
 

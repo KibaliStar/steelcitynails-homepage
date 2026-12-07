@@ -7,6 +7,7 @@ export default function initGallerySlider() {
     if (!el) return;
 
     const perView = parseInt(el.dataset.perView) || 4;
+    const perXL = parseInt(el.dataset.perViewXl) || 5;
     const perMd = parseInt(el.dataset.perViewMd) || 3;
     const perSm = parseInt(el.dataset.perViewSm) || 2;
     const space = parseInt(el.dataset.space) || 15;
@@ -23,7 +24,8 @@ export default function initGallerySlider() {
         breakpoints: {
             0: { slidesPerView: perSm, spaceBetween: space },
             768: { slidesPerView: perMd, spaceBetween: space },
-            992: { slidesPerView: perView, spaceBetween: space },
+            1024: { slidesPerView: perView, spaceBetween: space },
+            1280: { slidesPerView: perXL, spaceBetween: space },
         },
     });
 }

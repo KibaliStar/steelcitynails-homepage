@@ -2,6 +2,7 @@
 // import.meta.glob('../fonts/*.ttf');
 import initServicesSlider from "./services-slider";
 import initGallerySlider from "./gallery-slider";
+import "./qr";
 
 document.addEventListener("DOMContentLoaded", () => {
     // Finde alle Links im mobilen Menü

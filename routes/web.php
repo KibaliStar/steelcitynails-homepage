@@ -11,6 +11,7 @@ Route::get('/qrcode', fn() => view('qrcode'))->name('qrcode');
 Route::get('/nageldesign', fn() => view('nageldesign'))->name('nageldesign');
 Route::get('/visagistik', fn() => view('visagistik'))->name('visagistik');
 Route::get('/about', fn() => view('about'))->name('about');
+Route::get('/bewertung', fn() => view('bewertung'))->name('bewertung');
 Route::get('/buchen', fn() => view('buchen'))->name('buchen');
 Route::get('/galerie', fn() => view('galerie'))->name('galerie');
 Route::get('/produkte', fn() => view('produkte'))->name('produkte');

@@ -17,9 +17,9 @@ export default function initServicesSlider() {
     },
     breakpoints: {
       0:    { slidesPerView: 1, spaceBetween: 25 },
-      768:  { slidesPerView: 1, spaceBetween: 25 },
-      992:  { slidesPerView: 2, spaceBetween: 25 },
-      1200: { slidesPerView: 3, spaceBetween: 25 },
+      768:  { slidesPerView: 2, spaceBetween: 25 },
+      1024:  { slidesPerView: 3, spaceBetween: 25 },
+      1280: { slidesPerView: 4, spaceBetween: 25 },
     },
   });
 }

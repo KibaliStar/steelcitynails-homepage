@@ -20,7 +20,7 @@
             <p class="caption">
               {{ $service['name'] }}
               <span class="dash">—</span>
-              <span class="from">from</span>
+              <span class="from">ab</span>
               <span class="price"><em>{{ $service['price'] }}</em></span>
             </p>
           </div>
