@@ -62,7 +62,7 @@
             <div class="spezial_card">
                 <div class="spezial_card_oben">
                     <div class="spezial_card_logo">
-                        <x-scissor />
+                        <x-fingernail1 />
                     </div>
                     <div class="spezial_card_text">
                         <span class="spezial_title">Nagelkauer</span>
@@ -76,7 +76,7 @@
             <div class="spezial_card">
                 <div class="spezial_card_oben">
                     <div class="spezial_card_logo">
-                        <x-fingernail1 />
+                        <x-airbrushpistol />
                     </div>
                     <div class="spezial_card_text">
                         <span class="spezial_title">Airbrush-Design</span>
@@ -90,7 +90,7 @@
             <div class="spezial_card">
                 <div class="spezial_card_oben">
                     <div class="spezial_card_logo">
-                        <x-nail-polish />
+                        <x-fingernail2 />
                     </div>
                     <div class="spezial_card_text">
                         <span class="spezial_title">Schüler-Nägel</span>
@@ -105,7 +105,7 @@
             <div class="spezial_card">
                 <div class="spezial_card_oben">
                     <div class="spezial_card_logo">
-                        <x-cosmetic />
+                        <x-fingernail3 />
                     </div>
                     <div class="spezial_card_text">
                         <span class="spezial_title">Crazy-Nails</span>
@@ -471,7 +471,7 @@
                 <div class="kontakt_card">
                     <div class="kontakt_card_oben">
                         <div class="kontakt_card_logo">
-                            <x-scissor />
+                            <x-map />
                         </div>
                         <div class="kontakt_card_text">
                             <span class="kontakt_title">Adresse</span>
@@ -484,7 +484,7 @@
                 <div class="kontakt_card">
                     <div class="kontakt_card_oben">
                         <div class="kontakt_card_logo">
-                            <x-fingernail1 />
+                            <x-smartphone />
                         </div>
                         <div class="kontakt_card_text">
                             <span class="kontakt_title">Telefon</span>
@@ -497,7 +497,7 @@
                 <div class="kontakt_card">
                     <div class="kontakt_card_oben">
                         <div class="kontakt_card_logo">
-                            <x-nail-polish />
+                            <x-umschlag />
                         </div>
                         <div class="kontakt_card_text">
                             <span class="kontakt_title">Email</span>

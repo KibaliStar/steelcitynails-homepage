@@ -261,9 +261,14 @@
                     .kontakt_card_logo {
                         display: block;
                         flex: 0 0 64px;
-                        width: 64px;
-                        height: 64px;
+                        width: 3rem;
+                        height: 3rem;
                         color: var(--color-h2);
+
+                        svg {
+                            width: 2.5rem;
+                            height: 2.5rem;
+                        }
                     }
 
                     .kontakt_card_text {
