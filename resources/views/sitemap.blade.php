@@ -46,6 +46,10 @@
             <li><a href="{{ route('produkte') }}">Produkte</a></li>
             <li><a href="{{ route('anfrage') }}">Anfrage</a></li>
             <li><a href="{{ route('bewertung') }}">Bewertung</a></li>
+            <li><a href="{{ route('nagelkauer') }}">Nagelkauer</a></li>
+            <li><a href="{{ route('schuelernaegel') }}">Schülernägel</a></li>
+            <li><a href="{{ route('airbrush') }}">Airbrush</a></li>
+            <li><a href="{{ route('crazynails') }}">Crazy-Nails</a></li>
             <li><a href="{{ route('buchen') }}">Buchen</a></li>
             <li><a href="{{ route('kontakt') }}">Kontakt</a></li>
             <li><a href="{{ route('anfahrt') }}">Anfahrt</a></li>

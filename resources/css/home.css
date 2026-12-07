@@ -141,6 +141,77 @@
         }
     }
 
+    .spezial_grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        /* Mobil: 1 Spalte → 1x4 */
+        justify-content: space-between;
+        align-items: flex-start;
+        margin: 3rem 0 1rem 0;
+
+        .spezial_card {
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+            align-items: flex-start;
+            margin: 0.5rem;
+            padding: 1rem;
+            border-radius: 0.5rem;
+            background-color: #ffffff50;
+
+            .spezial_card_oben {
+                display: flex;
+                flex-direction: row;
+                justify-content: flex-start;
+                align-items: flex-start;
+                min-height: 160px;
+
+                .spezial_card_logo {
+                    display: block;
+                    flex: 0 0 64px;
+                    width: 64px;
+                    height: 64px;
+                    color: var(--color-h2);
+                }
+
+                .spezial_card_text {
+                    flex: 1 1 auto;
+                    min-width: 0;
+                    padding-left: 1rem;
+
+                    .spezial_title {
+                        display: block;
+                        width: 100%;
+                        text-align: left;
+                        color: var(--color-h4);
+                        font-size: 1.5rem;
+                        line-height: 1.2;
+                        font-weight: 700;
+                        font-family: 'Playfair Display', serif;
+                        margin: 0.25rem auto;
+                    }
+                }
+            }
+
+            .spezial_card_link {
+                width: 100%;
+                text-align: center;
+                text-transform: uppercase;
+                text-decoration: none;
+                font-weight: 800;
+                font-size: calc(var(--text-base) * 0.8);
+                color: var(--color-button3);
+                margin-top: 0.75rem;
+                transition: color 0.3s ease;
+
+                &:hover {
+                    text-decoration: underline;
+                    color: var(--color-button2);
+                }
+            }
+        }
+    }
+
     .home-section-wide {
         display: flex;
         flex-direction: column;
@@ -377,6 +448,11 @@
             /* Tablet: 2 Spalten → 2x2 */
         }
 
+        .spezial_grid {
+            grid-template-columns: repeat(2, 1fr);
+            /* Tablet: 2 Spalten → 2x2 */
+        }
+
         .home-section-wide {
             .kontakt_grid {
                 grid-template-columns: repeat(3, 1fr);
@@ -422,6 +498,11 @@
         }
 
         .staff_grid {
+            grid-template-columns: repeat(4, 1fr);
+            /* Desktop: 4 Spalten → 4x1 */
+        }
+
+        .spezial_grid {
             grid-template-columns: repeat(4, 1fr);
             /* Desktop: 4 Spalten → 4x1 */
         }
