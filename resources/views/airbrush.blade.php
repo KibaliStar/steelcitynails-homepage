@@ -110,9 +110,9 @@
     {{-- HERO --}}
     <section class="airbrush-hero">
         <div class="airbrush-hero__text">
-            <h3>30 Jahre Airbrush.<br>17 Jahre auf Nägeln.</h3>
+            <h3>30 Jahre Airbrush.<br>15 Jahre auf Nägeln.</h3>
             <p>
-                Ich arbeite seit über 30 Jahren mit Airbrush - und seit 17 Jahren mit Nägeln.
+                Ich arbeite seit über 30 Jahren mit Airbrush - und seit 15 Jahren mit Nägeln.
                 Als ich anfing, Nägel zu machen, habe ich schnell gemerkt: Meine Airbrush-Kenntnisse
                 passen perfekt zu wunderschönen Nageldesigns. Heute bin ich Airbrush-Spezialistin
                 im Bereich Nageldesign - und das zeige ich dir hier.
@@ -149,7 +149,7 @@
                 <strong>Weiche Übergänge:</strong> Farbverläufe, die mit Pinsel oder Gel nicht möglich sind.
             </p>
             <p>
-                <strong>Handwerk mit Erfahrung:</strong> 30 Jahre Airbrush, 17 Jahre Nageldesign -
+                <strong>Handwerk mit Erfahrung:</strong> 30 Jahre Airbrush, 15 Jahre Nageldesign -
                 du bekommst keine Anfängerarbeit.
             </p>
             <p>

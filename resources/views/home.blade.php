@@ -18,7 +18,7 @@
 
         {{-- WILLKOMMEN NailCare --}}
 
-        <section id="home-angebot" class="home-section">
+        <section id="home-welcome" class="home-section">
             <div class="home-section-block">
                 <div class="textseite">
                     <h2>Nail Care</h2>
@@ -66,7 +66,7 @@
                     </div>
                     <div class="spezial_card_text">
                         <span class="spezial_title">Nagelkauer</span>
-                        Du würst überall abgewiesen weil du Nagelkauer bist? <br>
+                        Du wirst überall abgewiesen weil du Nagelkauer bist? <br>
                         Wir helfen. Nagelkauer-Kur ab 45€*.
                     </div>
                 </div>
@@ -162,12 +162,9 @@
         <div class="home-section-block">
             <div class="textseite">
                 <h2>Über Mich</h2>
-                <h3>Willkommen</h3>
-                <h4>SteelCityNail ist der ideale Ort für hochwertige Nagelpflege und Visagistik in einer gemüthlichen
-                    Atmosphere</h4>
-                <p>Geschichte, Erfahre mehr, Tel, FAQ-Seite<br>
-                    Tabelle:
-                    Sterile Tools, Zertifikate, Produkte 100+ Colors, Brands
+                <h3>Handwerk mit Erfahrung</h3>
+                <h4>Seit 15 Jahren mache ich Nägel - mit Liebe zum Detail und einem Blick für das, was zu dir passt.</h4>
+                <p>Bei mir bekommst du Zeit, Ruhe und Designs, die zu dir passen.
                 </p>
                 <div class="home_ueber_mich_tel" style="margin-top: 1rem;">
                     <div class="icon_div">
@@ -208,7 +205,7 @@
                     </div>
                     <div class="spezial_card_text">
                         <span class="spezial_title">Sterile Tools</span>
-                        Wir benutzen Einwegmaterialien und desifizieren unsere Werkzeuge.
+                        Wir benutzen Einwegmaterialien und desinfizieren unsere Werkzeuge.
                     </div>
                 </div>
                 <a href="{{ route('produkte') }}#Tools" class="spezial_card_link">Mehr Info</a>
@@ -273,7 +270,7 @@
                 </picture> --}}
                 {{-- Neuer Container für das Hintergrundbild --}}
                 <div class="bg-image-container" style="background-image: url('{{ asset('images/Bild01.png') }}');">
-                    <a href="{{ route('galerie') }}#nageldesign" class="btn overlay-btn">Zur Galerie</a>
+                    <a href="{{ route('nageldesign') }}" class="btn overlay-btn">mehr Nageldesign</a>
                 </div>
             </div>
             <div class="textseite">
@@ -399,7 +396,7 @@
                             <span class="price-row__price">30€</span>
                         </div>
                         <div class="artikel_text">
-                            Wir findes das MakeUp für Ihre Hochzeit, Liste benötigter Materialien, Bestell-Liste. In unserem
+                            Wir finden das MakeUp für Ihre Hochzeit, Liste benötigter Materialien, Bestell-Liste. In unserem
                             Studio.
                         </div>
                     </div>
@@ -424,9 +421,10 @@
                         style="transform: scaleX(-1);  display: inline-block;">
                 </picture> --}}
                 <div class="bg-image-container"
-                    style="background-image: url('{{ asset('images/Bild06.png') }}'); transform: scaleX(-1);">
-                    <a href="{{ route('galerie') }}#visagistik" class="btn overlay-btn"
-                        style="transform: translateX(-50%) scaleX(-1);">Zur Galerie</a>
+                    style="background-image: url('{{ asset('images/Visagistik_300x300.png') }}'); 
+                    transform: scaleX(-1); background-position: 85% 50%;">
+                    <a href="{{ route('visagistik') }}" class="btn overlay-btn"
+                        style="transform: translateX(-50%) scaleX(-1);">mehr Visagistik</a>
                 </div>
             </div>
         </div>
@@ -439,16 +437,74 @@
 
     {{-- KUNDENMEINUNGEN --}}
 
-    {{-- <section id="home-rezensionen" class="home-section">
+    <section id="home-rezensionen" class="home-section">
         <div class="home-section-wide">
             <h2>Kundenmeinungen</h2>
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <p class="review-card-name">Lotty Müller</p>
+                    <p class="review-card-stars">★★★★★</p>
+                    <p class="review-card-text">
+                        Sehr gute Qualität und Arbeit, er ist freundlich und kompetent. Bin seit 2 Monaten bei ihm und gehe
+                        zu
+                        keinem anderen mehr. Er geht auf die Wünsche ein bleibt aber auch realistisch was möglich ist und
+                        was
+                        nicht. Bei Terminen sehr kooperativ und die Terminbuchung über die Website ist sehr einfach.
+                        Die Nägel halten sehr lange und sind sehr robust gerade auch bei der Arbeit mit Reinigungsmitteln
+                        und
+                        anderen Chemikalien halten sie einiges aus.
+                    </p>
+                </div>
+
+                <div class="review-card">
+                    <p class="review-card-name">Sophie Hobritz</p>
+                    <p class="review-card-stars">★★★★★</p>
+                    <p class="review-card-text">
+                        Seit mehreren Jahren eine sehr zufriedene Kundin. Nägel halten immer und auch mal länger als 4
+                        Wochen.
+                        Für jeden ist das passende für die Nägel dabei. Egal ob kurz, lang, schlicht oder auffällig.
+                        Wunderschöne und vielfältige Farbauswahl und diverse Gestaltungsmöglichten werden geboten und von
+                        mir
+                        sehr gerne genutzt. Er arbeitet sehr vorsichtig, meinen Naturnägeln wurde noch nie geschadet.
+                    </p>
+                </div>
+
+                <div class="review-card">
+                    <p class="review-card-name">Simone Nekat</p>
+                    <p class="review-card-stars">★★★★★</p>
+                    <p class="review-card-text">
+                        Ich bin immer sehr unentschlossen welches Nageldesign es denn sein soll ,mit Marcos Hilfe und
+                        Beratung
+                        werden wir aber immer fündig ,egal ob saisonal oder festlich .Für seine Ratschläge bin ich immer
+                        offen .
+                        Das Ergebnis kann sich immer sehen lassen. Seit 4 Jahren bin ich eine zufriedene Kundin . Danke
+                        Marco
+                    </p>
+                </div>
+
+                <div class="review-card">
+                    <p class="review-card-name">Monika Marx</p>
+                    <p class="review-card-stars">★★★★★</p>
+                    <p class="review-card-text">
+                        Spitze, besser gehts nicht. Ich liebe diese Nägel. Danke, Danke, Danke
+                    </p>
+                </div>
+            </div>
+
+            <div style="width: 100%; display: flex; flex-direction: row; align-items: center; justify-content: center;">
+                <a href="https://www.google.com/maps/place/Steelcitynails+Nageldesign+und+MakeUp/@52.1456507,14.6287148,14z/data=!3m1!5s0x4707b87b65d1abbb:0xca6b23de11afb381!4m8!3m7!1s0x4707b87b68f34f3f:0x346d9e368add7b69!8m2!3d52.1412903!4d14.6509096!9m1!1b1!16s%2Fg%2F11c0xr7mq0?entry=ttu&g_ep=EgoyMDI2MTIwMi4wIKXMDSoASAFQAw%3D%3D"
+                    target="_blank" rel="noopener" class="btn">
+                    Mehr Kundenmeinungen
+                </a>
+            </div>
+
+            <div class="top-link">
+                <a href="#top">
+                    <x-toparrow />
+                </a>
+            </div>
         </div>
-        <div class="top-link">
-            <a href="#top">
-                <x-toparrow />
-            </a>
-        </div>
-    </section> --}}
+    </section>
 
 
     {{-- KONTAKT BEREICH --}}

@@ -219,7 +219,7 @@
             <p class="crazy-hero__lead">
                 Crazy Nails ist meine einmalige Aktion: Du sagst mir deine Lieblingsfarbe -
                 ich mache daraus ein erstklassiges Design, das du dir selbst nie ausgesucht hättest.
-                Weil ich zeigen will, was 17 Jahre Nageldesign können.
+                Weil ich zeigen will, was 15 Jahre Nageldesign können.
             </p>
             <div class="price_list">
                 <div class="price_list_artikel">

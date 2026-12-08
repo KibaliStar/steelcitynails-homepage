@@ -14,16 +14,20 @@ class KontaktAnfrage extends Mailable
     use Queueable, SerializesModels;
 
     public $daten;
-    public $bilder;
+    // AUSKOMMENTIERT: Bilder werden nicht mehr hochgeladen / versendet
+    // public $bilder;
 
     /**
      * @param array $daten Die Textdaten aus dem Formular
+     * AUSKOMMENTIERT: $bilder-Parameter entfernt, da kein Bild-Upload mehr im Formular
      * @param array $bilder Die hochgeladenen Dateien (UploadedFile-Objekte)
      */
-    public function __construct(array $daten, array $bilder)
+    // public function __construct(array $daten, array $bilder)
+    public function __construct(array $daten)
     {
         $this->daten = $daten;
-        $this->bilder = $bilder;
+        // AUSKOMMENTIERT: Bilder werden nicht mehr übergeben
+        // $this->bilder = $bilder;
     }
 
     public function envelope(): Envelope
@@ -41,10 +45,14 @@ class KontaktAnfrage extends Mailable
         );
     }
 
+    // AUSKOMMENTIERT: attachments()-Methode wird nicht mehr gebraucht,
+    // da keine Bilder mehr angehängt werden. Kann komplett entfernt werden,
+    // wenn sicher keine Anhänge mehr versendet werden sollen.
+    /*
     public function attachments(): array
     {
         $attachments = [];
-        
+
         foreach ($this->bilder as $bild) {
             if ($bild) {
                 $attachments[] = Attachment::fromPath($bild->getRealPath())
@@ -55,4 +63,5 @@ class KontaktAnfrage extends Mailable
 
         return $attachments;
     }
+    */
 }

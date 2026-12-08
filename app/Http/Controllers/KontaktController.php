@@ -25,7 +25,9 @@ class KontaktController extends Controller
 
         // 1. Validierung: Nur das Nötigste ist Pflicht!
         $validated = $request->validate([
-            'thema' => 'required|string',
+            // AUSKOMMENTIERT: 'thema' wird für Nageldesign nicht mehr benötigt,
+            // da das Formular nur noch einen allgemeinen Reiter hat.
+            // 'thema' => 'required|string',
 
             // Name: Wir prüfen später im Code, ob mindestens eins ausgefüllt ist
             'vorname' => 'nullable|string|max:255',
@@ -36,17 +38,22 @@ class KontaktController extends Controller
 
             // Der Rest ist komplett optional (nullable)
             'email' => 'nullable|email|max:255',
-            'volljaehrig' => 'nullable',
-            'koerperstelle' => 'nullable|string',
-            'wunschtermin' => 'nullable|date',
+            // AUSKOMMENTIERT: 'volljaehrig' wurde durch 'schueler_azubi_student' ersetzt
+            // 'volljaehrig' => 'nullable',
+            'schueler_azubi_student' => 'nullable',
+            // AUSKOMMENTIERT: Tattoo-spezifische Felder werden nicht mehr gebraucht
+            // 'koerperstelle' => 'nullable|string',
+            // 'wunschtermin' => 'nullable|date',
             'nachricht' => 'nullable|string',
-            'stil' => 'nullable|string',
-            'groesse' => 'nullable|string',
-            'piercing_art' => 'nullable|string',
+            // AUSKOMMENTIERT: Tattoo-spezifische Felder
+            // 'stil' => 'nullable|string',
+            // 'groesse' => 'nullable|string',
+            // AUSKOMMENTIERT: Piercing-spezifisches Feld
+            // 'piercing_art' => 'nullable|string',
 
-            // Bilder bleiben optional
-            'bilder' => 'nullable|array|max:5',
-            'bilder.*' => 'image|mimes:jpeg,png,webp|max:5120',
+            // AUSKOMMENTIERT: Bild-Upload wurde aus dem Formular entfernt
+            // 'bilder' => 'nullable|array|max:5',
+            // 'bilder.*' => 'image|mimes:jpeg,png,webp|max:5120',
         ]);
 
         // 2. Zusätzliche Prüfung: Mindestens Vor- ODER Nachname muss da sein
@@ -54,11 +61,14 @@ class KontaktController extends Controller
             return back()->withErrors(['vorname' => 'Bitte gib mindestens deinen Vor- oder Nachnamen an.'])->withInput();
         }
 
-        // 3. Bilder holen
-        $bilder = $request->file('bilder') ?? [];
+        // AUSKOMMENTIERT: Bilder werden nicht mehr hochgeladen
+        // // 3. Bilder holen
+        // $bilder = $request->file('bilder') ?? [];
 
         // 4. E-Mail senden
-        Mail::to('mailsystem@bumblebeetattoo.de')->send(new KontaktAnfrage($validated, $bilder));
+        // HINWEIS: E-Mail-Adresse anpassen – hier steht noch die Tattoo-Adresse!
+        // Mail::to('mailsystem@bumblebeetattoo.de')->send(new KontaktAnfrage($validated, $bilder));
+        Mail::to('mailsystem@steelcitynails.de')->send(new KontaktAnfrage($validated));
 
         // 5. Erfolg
         return back()->with('success', 'Vielen Dank! Deine Anfrage wurde erfolgreich gesendet.');

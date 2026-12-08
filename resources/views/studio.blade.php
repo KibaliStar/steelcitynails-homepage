@@ -17,17 +17,12 @@
         }
 
         .aside-card {
-            background-color: #d49e1708;
+            background-color: #ffffff50;
             border-left: 3px solid transparent;
             border-radius: 16px;
             padding: 1.5rem;
             margin-bottom: 1.5rem;
             transition: all 0.2s ease;
-
-            &:hover {
-                background-color: #1d1d1d;
-                border-left: 3px solid var(--color-text-link);
-            }
 
             h3 {
                 font-size: 1.2rem;
@@ -115,14 +110,14 @@
 @endsection
 
 @section('content')
-    <h1>Studio</h1>
+    <h1 style="display: none;">Studio</h1>
     <div class="aside-card" aria-label="Kontakt">
-        <h2>KONTAKT</h2>
+        <h2>Kontakt</h2>
         @include('partials.card_kontakt')
     </div>
     {{-- Öffnungszeiten --}}
     <div class="aside-card" aria-label="Öffnungszeiten">
-        <h2>ÖFFNUNGSZEITEN</h2>
+        <h2>Öffnungszeiten</h2>
         <ul class="day-list">
             <li>Mo - Fr* 11:00 – 18:00</li>
             <li>Sa* 12:00 – 16:00</li>
@@ -131,7 +126,7 @@
     </div>
     {{-- Sozialmedia Accounts --}}
     <div class="aside-card" aria-label="Sozialmedia Accounts">
-        <h2>SOCIAL</h2>
+        <h2>Sozialmedia</h2>
         <div class="social-grid">
             <a href="#" class="social-icon" title="Instagram" target="_blank" rel="noopener noreferrer">
                 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
@@ -241,9 +236,9 @@
     </div>
     {{-- Studio Regeln --}}
     <div class="aside-card" aria-label="Studio Regeln">
-        <h2>STUDIO REGELN</h2>
+        <h2>Studio Regeln</h2>
         <ul class="rules-list">
-            <li>Kein Nageldesign / MakeUp ohne Termin</li>
+            <li>Kein Nageldesign oder MakeUp ohne Termin</li>
         </ul>
     </div>
 @endsection
