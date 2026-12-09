@@ -3,7 +3,8 @@
 @section('title', 'Galerie')
 
 @section('description',
-    'Steelcitynails dein Nagelstudio in Eisenhüttenstadt, hier findest du eine Galerie mit ausgewählten Arbeiten')
+    'Steelcitynails dein Nagelstudio in Eisenhüttenstadt, hier findest du eine Galerie mit
+    ausgewählten Arbeiten')
 
 @section('styles')
     <style>
@@ -44,29 +45,34 @@
 @endsection
 
 @section('content')
-    <h1>Galerie</h1>
+    <div class="standard-section-left" style="margin-bottom: 3rem;">
+        <h1 style="display: none;">Hier findest du unsere Galerie</h1>
+        <h2>Galerie</h2>
+        <p class="text-center" style="width: 100%; margin: 3rem auto;">
+            (Die Galerie befindet sich zur Zeit noch im Aufbau)
+        </p>
 
-    @php
-        // JSON-Datei serverseitig einlesen
-        $jsonPfad = public_path('galeriebilder.json');
-        $bilder = [];
+        @php
+            // JSON-Datei serverseitig einlesen
+            $jsonPfad = public_path('galeriebilder.json');
+            $bilder = [];
 
-        if (file_exists($jsonPfad)) {
-            $jsonInhalt = file_get_contents($jsonPfad);
-            $alleBilder = json_decode($jsonInhalt, true) ?? [];
+            if (file_exists($jsonPfad)) {
+                $jsonInhalt = file_get_contents($jsonPfad);
+                $alleBilder = json_decode($jsonInhalt, true) ?? [];
 
-            // Nur Bilder anzeigen, deren hash-Array den gewünschten Hash enthält
-            $gewuenschterHash = 'tattoo';
-            $bilder = array_filter($alleBilder, function ($bild) use ($gewuenschterHash) {
-                return isset($bild['hash']) &&
-                    is_array($bild['hash']) &&
-                    in_array($gewuenschterHash, $bild['hash'], true);
-            });
-        }
-    @endphp
+                // Nur Bilder anzeigen, deren hash-Array den gewünschten Hash enthält
+                $gewuenschterHash = 'tattoo';
+                $bilder = array_filter($alleBilder, function ($bild) use ($gewuenschterHash) {
+                    return isset($bild['hash']) &&
+                        is_array($bild['hash']) &&
+                        in_array($gewuenschterHash, $bild['hash'], true);
+                });
+            }
+        @endphp
 
-    <div class="grid" id="galeriegrid" data-hash="nageldesign">
-        {{-- <div class="grid-item">
+        <div class="grid" id="galeriegrid" data-hash="nageldesign">
+            {{-- <div class="grid-item">
             <div class="card-content-image">
                 <img src="galerieimages/frog.png" alt="Frosch Bild" />
                 Frosch
@@ -79,18 +85,18 @@
                 Bär
             </div>
         </div> --}}
-        @forelse ($bilder as $bild)
-            <div class="grid-item">
-                <div class="card-content-image">
-                    <img src="{{ asset($bild['src']) }}" alt="{{ $bild['alt'] }}" />
-                    {{ $bild['alt'] }}
+            @forelse ($bilder as $bild)
+                <div class="grid-item">
+                    <div class="card-content-image">
+                        <img src="{{ asset($bild['src']) }}" alt="{{ $bild['alt'] }}" />
+                        {{ $bild['alt'] }}
+                    </div>
                 </div>
-            </div>
-        @empty
-            <p>Keine Bilder für diesen Bereich gefunden.</p>
-        @endforelse
+            @empty
+                <p>Keine Bilder für diesen Bereich gefunden.</p>
+            @endforelse
+        </div>
     </div>
-
     <script src="{{ asset('js/masonry.pkgd.js') }}"></script>
     <script>
         window.addEventListener('load', function() {

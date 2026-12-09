@@ -51,6 +51,7 @@
             <li><a href="{{ route('airbrush') }}">Airbrush</a></li>
             <li><a href="{{ route('crazynails') }}">Crazy-Nails</a></li>
             <li><a href="{{ route('buchen') }}">Buchen</a></li>
+            <li><a href="{{ route('online-termin-buchen') }}">Online Termin Buchen</a></li>
             <li><a href="{{ route('kontakt') }}">Kontakt</a></li>
             <li><a href="{{ route('anfahrt') }}">Anfahrt</a></li>
             <li><a href="{{ route('wero') }}">WERO</a></li>

@@ -13,6 +13,7 @@ Route::get('/visagistik', fn() => view('visagistik'))->name('visagistik');
 Route::get('/about', fn() => view('about'))->name('about');
 Route::get('/bewertung', fn() => view('bewertung'))->name('bewertung');
 Route::get('/buchen', fn() => view('buchen'))->name('buchen');
+Route::get('/online-termin-buchen', fn() => view('buchen'))->name('buchen');
 Route::get('/galerie', fn() => view('galerie'))->name('galerie');
 Route::get('/produkte', fn() => view('produkte'))->name('produkte');
 Route::get('/schuelernaegel', fn() => view('schuelernaegel'))->name('schuelernaegel');
@@ -55,6 +56,7 @@ Route::get('/sitemap.xml', function () {
         ->add(Url::create('/anfahrt')->setPriority(0.6)->setLastModificationDate($lastMod('anfahrt')))
         ->add(Url::create('/anfrage')->setPriority(0.8)->setLastModificationDate($lastMod('anfrage')))
         ->add(Url::create('/buchen')->setPriority(0.8)->setLastModificationDate($lastMod('buchen')))
+        ->add(Url::create('/online-termin-buchen')->setPriority(0.8)->setLastModificationDate($lastMod('buchen')))
         ->add(Url::create('/datenschutz')->setPriority(0.3)->setLastModificationDate($lastMod('datenschutz')))
         ->add(Url::create('/faq')->setPriority(0.7)->setLastModificationDate($lastMod('faq')))
         ->add(Url::create('/impressum')->setPriority(0.3)->setLastModificationDate($lastMod('impressum')))
