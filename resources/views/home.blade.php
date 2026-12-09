@@ -37,11 +37,11 @@
                     </picture>
                 </div>
             </div>
-            <div class="top-link">
+            {{-- <div class="top-link">
                 <a href="#top">
                     <x-toparrow />
                 </a>
-            </div>
+            </div> --}}
         </section>
     </hero>
 
@@ -54,75 +54,77 @@
     {{-- Besonderheiten --}}
 
     <section id="spezial" class="home-section">
-        <h2>Spezials</h2>
-        <h3>
-            Was uns besonders macht.
-        </h3>
-        <div class="spezial_grid">
-            <div class="spezial_card">
-                <div class="spezial_card_oben">
-                    <div class="spezial_card_logo">
-                        <x-fingernail1 />
+        <div class="home-section-wide">
+            <h2>Spezials</h2>
+            <h3>
+                Was uns besonders macht.
+            </h3>
+            <div class="spezial_grid">
+                <div class="spezial_card">
+                    <div class="spezial_card_oben">
+                        <div class="spezial_card_logo">
+                            <x-fingernail1 />
+                        </div>
+                        <div class="spezial_card_text">
+                            <span class="spezial_title">Nagelkauer</span>
+                            Du wirst überall abgewiesen weil du Nagelkauer bist? <br>
+                            Wir helfen. Nagelkauer-Kur ab 45€*.
+                        </div>
                     </div>
-                    <div class="spezial_card_text">
-                        <span class="spezial_title">Nagelkauer</span>
-                        Du wirst überall abgewiesen weil du Nagelkauer bist? <br>
-                        Wir helfen. Nagelkauer-Kur ab 45€*.
-                    </div>
+                    <a href="{{ route('nagelkauer') }}" class="spezial_card_link">Mehr Info</a>
                 </div>
-                <a href="{{ route('nagelkauer') }}" class="spezial_card_link">Mehr Info</a>
-            </div>
 
-            <div class="spezial_card">
-                <div class="spezial_card_oben">
-                    <div class="spezial_card_logo">
-                        <x-airbrushpistol />
+                <div class="spezial_card">
+                    <div class="spezial_card_oben">
+                        <div class="spezial_card_logo">
+                            <x-airbrushpistol />
+                        </div>
+                        <div class="spezial_card_text">
+                            <span class="spezial_title">Airbrush-Design</span>
+                            Wunderschöne Airbrush-Designs vom Spezialisten.
+                            <br> Airbrush-Nägel ab 2,50€/Nagel*.
+                        </div>
                     </div>
-                    <div class="spezial_card_text">
-                        <span class="spezial_title">Airbrush-Design</span>
-                        Wunderschöne Airbrush-Designs vom Spezialisten.
-                        <br> Airbrush-Nägel ab 2,50€/Nagel*.
-                    </div>
+                    <a href="{{ route('airbrush') }}" class="spezial_card_link">Mehr Info</a>
                 </div>
-                <a href="{{ route('airbrush') }}" class="spezial_card_link">Mehr Info</a>
-            </div>
 
-            <div class="spezial_card">
-                <div class="spezial_card_oben">
-                    <div class="spezial_card_logo">
-                        <x-fingernail2 />
+                <div class="spezial_card">
+                    <div class="spezial_card_oben">
+                        <div class="spezial_card_logo">
+                            <x-fingernail2 />
+                        </div>
+                        <div class="spezial_card_text">
+                            <span class="spezial_title">Schüler-Nägel</span>
+                            Du bist Schüler, Azubi oder Student?<br>
+                            Nägel komplett <br>
+                            20€*.
+                        </div>
                     </div>
-                    <div class="spezial_card_text">
-                        <span class="spezial_title">Schüler-Nägel</span>
-                        Du bist Schüler, Azubi oder Student?<br>
-                        Nägel komplett <br>
-                        20€*.
-                    </div>
+                    <a href="{{ route('schuelernaegel') }}" class="spezial_card_link">Mehr Info</a>
                 </div>
-                <a href="{{ route('schuelernaegel') }}" class="spezial_card_link">Mehr Info</a>
-            </div>
 
-            <div class="spezial_card">
-                <div class="spezial_card_oben">
-                    <div class="spezial_card_logo">
-                        <x-fingernail3 />
+                <div class="spezial_card">
+                    <div class="spezial_card_oben">
+                        <div class="spezial_card_logo">
+                            <x-fingernail3 />
+                        </div>
+                        <div class="spezial_card_text">
+                            <span class="spezial_title">Crazy-Nails</span>
+                            Schräger Name,
+                            schräge Aktion.<br>
+                            Lass uns Nägel für Sozial Media machen. Du suchst die Farbe aus, ich das Design.<br>
+                            nur 20€* komplett.
+                        </div>
                     </div>
-                    <div class="spezial_card_text">
-                        <span class="spezial_title">Crazy-Nails</span>
-                        Schräger Name,
-                        schräge Aktion.<br>
-                        Lass uns Nägel für Sozial Media machen. Du suchst die Farbe aus, ich das Design.<br>
-                        nur 20€* komplett.
-                    </div>
+                    <a href="{{ route('crazynails') }}" class="spezial_card_link">Mehr Info</a>
                 </div>
-                <a href="{{ route('crazynails') }}" class="spezial_card_link">Mehr Info</a>
-            </div>
 
-        </div>
-        <div class="top-link">
-            <a href="#top">
-                <x-toparrow />
-            </a>
+            </div>
+            <div class="top-link">
+                <a href="#top">
+                    <x-toparrow />
+                </a>
+            </div>
         </div>
     </section>
 
@@ -187,68 +189,68 @@
             </div>
         </div>
 
-        <div class="top-link">
+        {{-- <div class="top-link">
             <a href="#top">
                 <x-toparrow />
             </a>
-        </div>
+        </div> --}}
     </section>
 
     {{-- STAFF --}}
 
-    <section id="spezial" class="home-section">
-        <div class="spezial_grid">
-            <div class="spezial_card">
-                <div class="spezial_card_oben">
-                    <div class="spezial_card_logo">
+    <section id="staff" class="home-section">
+        <div class="staff_grid">
+            <div class="staff_card">
+                <div class="staff_card_oben">
+                    <div class="staff_card_logo">
                         <x-scissor />
                     </div>
-                    <div class="spezial_card_text">
-                        <span class="spezial_title">Sterile Tools</span>
+                    <div class="staff_card_text">
+                        <span class="staff_title">Sterile Tools</span>
                         Wir benutzen Einwegmaterialien und desinfizieren unsere Werkzeuge.
                     </div>
                 </div>
-                <a href="{{ route('produkte') }}#Tools" class="spezial_card_link">Mehr Info</a>
+                <a href="{{ route('produkte') }}#Tools" class="staff_card_link">Mehr Info</a>
             </div>
 
-            <div class="spezial_card">
-                <div class="spezial_card_oben">
-                    <div class="spezial_card_logo">
+            <div class="staff_card">
+                <div class="staff_card_oben">
+                    <div class="staff_card_logo">
                         <x-fingernail1 />
                     </div>
-                    <div class="spezial_card_text">
-                        <span class="spezial_title">Zertifikate</span>
+                    <div class="staff_card_text">
+                        <span class="staff_title">Zertifikate</span>
                         Deine ausgebildeten Artists arbeiten schnell und sicher.
                     </div>
                 </div>
-                <a href="{{ route('about') }}#zertifikate" class="spezial_card_link">Mehr Info</a>
+                <a href="{{ route('about') }}#zertifikate" class="staff_card_link">Mehr Info</a>
             </div>
 
-            <div class="spezial_card">
-                <div class="spezial_card_oben">
-                    <div class="spezial_card_logo">
+            <div class="staff_card">
+                <div class="staff_card_oben">
+                    <div class="staff_card_logo">
                         <x-nail-polish />
                     </div>
-                    <div class="spezial_card_text">
-                        <span class="spezial_title">100+ Colors</span>
+                    <div class="staff_card_text">
+                        <span class="staff_title">100+ Colors</span>
                         Du kannst aus einer großen Palette von Farben und Materialien wählen.
                     </div>
                 </div>
-                <a href="{{ route('produkte') }}#Colors" class="spezial_card_link">Mehr Info</a>
+                <a href="{{ route('produkte') }}#Colors" class="staff_card_link">Mehr Info</a>
             </div>
 
-            <div class="spezial_card">
-                <div class="spezial_card_oben">
-                    <div class="spezial_card_logo">
+            <div class="staff_card">
+                <div class="staff_card_oben">
+                    <div class="staff_card_logo">
                         <x-cosmetic />
                     </div>
-                    <div class="spezial_card_text">
-                        <span class="spezial_title">Brands</span>
+                    <div class="staff_card_text">
+                        <span class="staff_title">Brands</span>
                         Unsere Produktpartner.<br>
                         Nail:Code, Toni, Beni Durrer, etc.
                     </div>
                 </div>
-                <a href="{{ route('produkte') }}#Brands" class="spezial_card_link">Mehr Info</a>
+                <a href="{{ route('produkte') }}#Brands" class="staff_card_link">Mehr Info</a>
             </div>
 
         </div>
@@ -329,32 +331,12 @@
                 </div>
             </div>
         </div>
-        <div class="top-link">
+        {{-- <div class="top-link">
             <a href="#top">
                 <x-toparrow />
             </a>
-        </div>
+        </div> --}}
     </section>
-
-    {{-- PRODUKTE --}}
-
-    {{-- <section id="home-produkte" class="home-section">
-        <div class="home-section-block">
-            <div class="nail_produkte">
-                <h2>Produkte</h2>
-                <h3>Produkte <br> für Ihre Nagelpflege</h3>
-                Kaufen Sie Feilen, Buffer, Pflegeöl bei und im Salon.
-                <div style="margin-top: 3rem;">
-                    <a href="{{ route('produkte') }}" class="btn">Erfahre mehr</a>
-                </div>
-            </div>
-        </div>
-        <div class="top-link">
-            <a href="#top">
-                <x-toparrow />
-            </a>
-        </div>
-    </section> --}}
 
     {{-- VISAGISTIK --}}
 
@@ -434,6 +416,26 @@
             </a>
         </div>
     </section>
+
+    {{-- PRODUKTE - Die wir im Studio verkaufen - zZ keine --}}
+
+    {{-- <section id="home-produkte" class="home-section">
+        <div class="home-section-block">
+            <div class="nail_produkte">
+                <h2>Produkte</h2>
+                <h3>Produkte <br> für Ihre Nagelpflege</h3>
+                Kaufen Sie Feilen, Buffer, Pflegeöl bei und im Salon.
+                <div style="margin-top: 3rem;">
+                    <a href="{{ route('produkte') }}" class="btn">Erfahre mehr</a>
+                </div>
+            </div>
+        </div>
+        <div class="top-link">
+            <a href="#top">
+                <x-toparrow />
+            </a>
+        </div>
+    </section> --}}
 
     {{-- KUNDENMEINUNGEN --}}
 

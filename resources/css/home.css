@@ -21,7 +21,7 @@
             align-items: flex-start;
             width: 100%;
             /* background-color: burlywood; */
-            padding: 1rem 3rem;
+            padding: 0 3rem;
         }
 
         .bildseite {
@@ -43,7 +43,7 @@
                     object-fit: cover;
                     object-position: center;
                     display: block;
-                    border: 0.66rem solid white;
+                    /* border: 0.66rem solid white; */
                 }
             }
 
@@ -56,7 +56,7 @@
                 background-size: cover;
                 background-position: center;
                 background-repeat: no-repeat;
-                border: 0.66rem solid white;
+                /* border: 0.66rem solid white; */
 
                 .overlay-btn {
                     position: absolute;
@@ -74,8 +74,9 @@
         grid-template-columns: 1fr;
         /* Mobil: 1 Spalte → 1x4 */
         justify-content: space-between;
-        align-items: flex-start;
-        margin: 3rem 0 1rem 0;
+        /* align-items: flex-start; */ /* verhindert das alle cards gleich hoch sind */
+        margin: 1rem 0 1rem 0;
+        grid-auto-rows: 1fr; /* macht alle cards gleich hoch */
 
         .staff_card {
             display: flex;
@@ -93,6 +94,7 @@
                 justify-content: flex-start;
                 align-items: flex-start;
                 min-height: 160px;
+                margin-bottom: 1rem;
 
                 .staff_card_logo {
                     display: block;
@@ -129,7 +131,7 @@
                 font-weight: 800;
                 font-size: calc(var(--text-base) * 0.8);
                 color: var(--color-button3);
-                margin-top: 0.75rem;
+                margin-top: auto;   /*  schiebt den Link nach unten */
                 transition: color 0.3s ease;
 
                 &:hover {
@@ -145,8 +147,9 @@
         grid-template-columns: 1fr;
         /* Mobil: 1 Spalte → 1x4 */
         justify-content: space-between;
-        align-items: flex-start;
-        margin: 3rem 0 1rem 0;
+        /* align-items: flex-start; */ /* verhindert das strecken der cards*/
+        margin: 0.5rem 0 1rem 0;
+        grid-auto-rows: 1fr; /* sorgt dafür das alle cards gleich hoch sind*/
 
         .spezial_card {
             display: flex;
@@ -164,6 +167,7 @@
                 justify-content: flex-start;
                 align-items: flex-start;
                 min-height: 160px;
+                margin-bottom: 1rem;
 
                 .spezial_card_logo {
                     display: block;
@@ -200,8 +204,8 @@
                 font-weight: 800;
                 font-size: calc(var(--text-base) * 0.8);
                 color: var(--color-button3);
-                margin-top: 0.75rem;
                 transition: color 0.3s ease;
+                margin-top: auto;   /*  schiebt den Link nach unten */
 
                 &:hover {
                     text-decoration: underline;
@@ -235,8 +239,9 @@
             grid-template-columns: 1fr;
             /* Mobil: 1 Spalte → 1x3 */
             justify-content: space-between;
-            align-items: flex-start;
+            /* align-items: flex-start; */ /* verhindert das alle cards gleich hoch sind */
             margin: 3rem 0 1rem 0;
+            grid-auto-rows: 1fr; /* macht alle cards gleich hoch */
 
             .kontakt_card {
                 display: flex;
@@ -446,7 +451,7 @@
         display: flex;
         flex-direction: column;
         min-height: 260px;
-        background: #fff;
+        background: #ffffff50;
 
         .review-card-name {
             font-weight: 700;
