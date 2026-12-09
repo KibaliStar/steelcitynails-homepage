@@ -30,19 +30,15 @@
         }
     </script>
     <script>
-        document.addEventListener('DOMContentLoaded', function() {
+        function trackPageView() {
             const trackingData = {
                 website: 'nageldesign',
                 url: window.location.pathname + window.location.search,
                 referrer: document.referrer || 'direct',
                 device: window.innerWidth < 768 ? 'mobile' : (window.innerWidth < 1024 ? 'tablet' : 'desktop')
             };
-
             const endpoint = 'https://seoexpert.trinkbecherdepot.de/track.php';
-
-            // Daten als URLSearchParams senden (löst keinen CORS-Fehler aus)
             const params = new URLSearchParams(trackingData);
-
             if (navigator.sendBeacon) {
                 navigator.sendBeacon(endpoint, params);
             } else {
@@ -50,6 +46,16 @@
                     method: 'POST',
                     body: params
                 });
+            }
+        }
+
+        // 1. Normales Laden der Seite
+        document.addEventListener('DOMContentLoaded', trackPageView);
+
+        // 2. Rückkehr aus dem bfcache (Browser-Zurück-Button)
+        window.addEventListener('pageshow', function(event) {
+            if (event.persisted) {
+                trackPageView();
             }
         });
     </script>
