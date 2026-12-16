@@ -10,3 +10,25 @@
         @include('partials.card_kontakt')
     </div>
 @endsection
+
+<link href="https://cdn.jsdelivr.net/npm/@n8n/chat/dist/style.css" rel="stylesheet" />
+<script type="module">
+    import {
+        createChat
+    } from 'https://cdn.jsdelivr.net/npm/@n8n/chat/dist/chat.bundle.es.js';
+
+    createChat({
+        https: //n8n.trinkbecherdepot.de/webhook/ae127411-aaa5-45d8-8400-3ea8f2f2e525/chat,
+            showWelcomeScreen: false,
+        initialMessages: ['Hallo! Wie kann ich dir helfen?'],
+        i18n: {
+            en: {
+                title: 'Nagelstudio',
+                subtitle: 'Frag uns alles',
+                footer: '',
+                getStarted: 'Neue Konversation',
+                inputPlaceholder: 'Deine Frage...',
+            },
+        },
+    });
+</script>
