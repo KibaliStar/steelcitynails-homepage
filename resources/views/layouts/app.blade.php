@@ -77,9 +77,46 @@
     @spamprotectJs
 
     @yield('scripts')
+    {{-- APARTE Chatbot --}}
+    {{-- <link href="https://cdn.jsdelivr.net/npm/@aparte/n8n-chat@1.1.11/dist/style.css" rel="stylesheet" />
+    <script type="module">
+        import {
+            createChat
+        } from 'https://cdn.jsdelivr.net/npm/@aparte/n8n-chat@1.1.11/dist/cdn/n8n-chat.js';
+
+        createChat({
+            webhookUrl: 'https://n8n.trinkbecherdepot.de/webhook/ae127411-aaa5-45d8-8400-3ea8f2f2e525/chat',
+            defaultLanguage: 'de',
+            showWelcomeScreen: false,
+            initialMessages: ['Hallo! Wie kann ich dir helfen?'],
+        });
+    </script> --}}
+
+    {{-- CHATBOT --}}
+    <link href="https://cdn.jsdelivr.net/npm/@n8n/chat/dist/style.css" rel="stylesheet" />
+    <script type="module">
+        import {
+            createChat
+        } from 'https://cdn.jsdelivr.net/npm/@n8n/chat/dist/chat.bundle.es.js';
+
+        createChat({
+            webhookUrl: 'https://n8n.trinkbecherdepot.de/webhook/ae127411-aaa5-45d8-8400-3ea8f2f2e525/chat',
+            showWelcomeScreen: false,
+            initialMessages: ['Hallo! Wie kann ich dir helfen?'],
+            i18n: {
+                de: {
+                    title: 'Steelcitynails',
+                    subtitle: 'Frag uns alles',
+                    footer: 'Text test',
+                    getStarted: 'Neue Konversation',
+                    inputPlaceholder: 'Deine Frage...',
+                },
+            },
+        });
+    </script>
+
+
     <!-- EIGENES ANALYTICS TRACKING -->
-
-
     <!-- Fallback, falls JavaScript deaktiviert ist -->
     <noscript>
         <img src="https://seoexpert.trinkbecherdepot.de/track.php?site=nageldesign&amp;url={{ request()->path() }}"
